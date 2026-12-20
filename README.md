@@ -41,7 +41,8 @@ I enjoy turning business needs into working systems, and automating whatever is 
 
 ### 🚀 Projects
 - **[Quadravistoria](https://portifolio.jhdias.com.br)**: my own SaaS platform, running on a Linux VPS with Docker, Traefik and PostgreSQL
-- **JHDIAS**: systems implementation, integration and support for clients
+- **[JHDIAS](https://jhdias.com.br)**: systems implementation, integration and support for clients
+- **[Portifólio](https://portifolio.jhdias.com.br)**: Portfolio page; here I present a summary of my projects, contact information, and social media.
 
 ### 🎓 Education
 B.Sc. in Financial Management (Celso Lisboa, 2024). My finance background helps me understand the business processes behind the systems.
