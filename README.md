@@ -18,8 +18,9 @@ Gosto de transformar necessidades de negócio em sistemas funcionando, e de auto
 - **Automação com IA**: uso de ferramentas como Claude Code para investigar erros e acelerar entregas
 
 ### 🚀 Projetos
-- **[Quadravistoria](https://portifolio.jhdias.com.br)**: plataforma SaaS própria, hospedada em VPS Linux com Docker, Traefik e PostgreSQL
-- **JHDIAS**: implantação, integração e suporte de sistemas para clientes
+- **[Quadrabit](https://quadrabit.com.br)**: plataforma SaaS própria, hospedada em VPS Linux com Docker, Traefik e PostgreSQL
+- **[JHDIAS](https://jhdias.com.br)**: implantação, integração e suporte de sistemas para clientes
+- **[Portifólio](https://portifolio.jhdias.com.br)**: Página com meu portfólio, aqui apresento um resumo dos meus projetos, contatos e redes sociais.
 
 ### 🎓 Formação
 Gestão Financeira (Celso Lisboa, 2024). A formação em finanças me ajuda a entender os processos de negócio por trás dos sistemas.
@@ -40,7 +41,7 @@ I enjoy turning business needs into working systems, and automating whatever is 
 - **AI-assisted automation**: tools like Claude Code to troubleshoot issues and speed up delivery
 
 ### 🚀 Projects
-- **[Quadravistoria](https://portifolio.jhdias.com.br)**: my own SaaS platform, running on a Linux VPS with Docker, Traefik and PostgreSQL
+- **[Quadrabit](https://quadrabit.com.br)**: my own SaaS platform, running on a Linux VPS with Docker, Traefik and PostgreSQL
 - **[JHDIAS](https://jhdias.com.br)**: systems implementation, integration and support for clients
 - **[Portifólio](https://portifolio.jhdias.com.br)**: Portfolio page; here I present a summary of my projects, contact information, and social media.
 
